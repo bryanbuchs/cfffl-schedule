@@ -108,6 +108,9 @@ for wk in range(len(intra_rounds[0])):
 intra_begin = intra_weeks
 # shuffle order for ending intra-division weeks to avoid identical blocks
 intra_end = random.sample(intra_weeks, len(intra_weeks))
+# ensure ending weeks ordering is not the same as the beginning
+while intra_end == intra_begin:
+    intra_end = random.sample(intra_weeks, len(intra_weeks))
 sched = intra_begin + sched + intra_end
 
 # validate schedule rules
