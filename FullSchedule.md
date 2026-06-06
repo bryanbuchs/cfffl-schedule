@@ -2,127 +2,127 @@
 
 ## Week 1
 
-- Chuck vs Ken
-- Alex/Kirk vs Steve
-- Dave vs Bryan
-- Jim vs Craig
-- Jourdain vs Chris
-- Tao vs Ty
+- Tao vs Craig
+- Chris vs Alex/Kirk
+- Bryan vs Ken
+- Chuck vs Jourdain
+- Jim vs Dave
+- Ty vs Stephen
 
 ## Week 2
 
-- Chuck vs Steve
-- Ken vs Alex/Kirk
-- Dave vs Craig
-- Bryan vs Jim
-- Jourdain vs Ty
-- Chris vs Tao
+- Tao vs Alex/Kirk
+- Craig vs Chris
+- Bryan vs Jourdain
+- Ken vs Chuck
+- Jim vs Stephen
+- Dave vs Ty
 
 ## Week 3
 
-- Chuck vs Alex/Kirk
-- Steve vs Ken
-- Dave vs Jim
-- Craig vs Bryan
-- Jourdain vs Tao
-- Ty vs Chris
+- Tao vs Chris
+- Alex/Kirk vs Craig
+- Bryan vs Chuck
+- Jourdain vs Ken
+- Jim vs Ty
+- Stephen vs Dave
 
 ## Week 4
 
-- Jim vs Chris
-- Bryan vs Ty
-- Steve vs Jourdain
-- Ken vs Craig
-- Chuck vs Tao
-- Alex/Kirk vs Dave
+- Tao vs Jim
+- Craig vs Stephen
+- Ken vs Dave
+- Chris vs Bryan
+- Chuck vs Ty
+- Alex/Kirk vs Jourdain
 
 ## Week 5
 
-- Steve vs Jim
-- Dave vs Chris
-- Bryan vs Tao
-- Ken vs Jourdain
-- Chuck vs Ty
-- Alex/Kirk vs Craig
+- Jourdain vs Dave
+- Tao vs Bryan
+- Chris vs Stephen
+- Alex/Kirk vs Chuck
+- Ken vs Jim
+- Craig vs Ty
 
 ## Week 6
 
-- Craig vs Chris
-- Alex/Kirk vs Tao
-- Chuck vs Jourdain
-- Jim vs Ty
-- Ken vs Bryan
-- Steve vs Dave
+- Craig vs Chuck
+- Jourdain vs Jim
+- Alex/Kirk vs Ken
+- Bryan vs Dave
+- Tao vs Stephen
+- Chris vs Ty
 
 ## Week 7
 
-- Dave vs Jourdain
-- Craig vs Tao
-- Alex/Kirk vs Chris
+- Craig vs Dave
+- Chris vs Chuck
+- Bryan vs Jim
 - Ken vs Ty
-- Steve vs Bryan
-- Chuck vs Jim
+- Tao vs Jourdain
+- Alex/Kirk vs Stephen
 
 ## Week 8
 
-- Craig vs Ty
-- Ken vs Chris
-- Chuck vs Dave
-- Alex/Kirk vs Bryan
-- Steve vs Tao
-- Jim vs Jourdain
+- Chuck vs Stephen
+- Chris vs Jim
+- Alex/Kirk vs Dave
+- Craig vs Bryan
+- Tao vs Ken
+- Jourdain vs Ty
 
 ## Week 9
 
-- Dave vs Ty
-- Chuck vs Chris
-- Ken vs Tao
-- Bryan vs Jourdain
-- Steve vs Craig
+- Jourdain vs Stephen
 - Alex/Kirk vs Jim
+- Bryan vs Ty
+- Tao vs Chuck
+- Chris vs Dave
+- Craig vs Ken
 
 ## Week 10
 
-- Alex/Kirk vs Jourdain
-- Chuck vs Craig
-- Steve vs Ty
-- Dave vs Tao
-- Bryan vs Chris
-- Ken vs Jim
+- Chuck vs Dave
+- Tao vs Ty
+- Craig vs Jim
+- Chris vs Jourdain
+- Alex/Kirk vs Bryan
+- Ken vs Stephen
 
 ## Week 11
 
 - Alex/Kirk vs Ty
-- Jim vs Tao
-- Steve vs Chris
-- Ken vs Dave
-- Chuck vs Bryan
 - Craig vs Jourdain
+- Chris vs Ken
+- Bryan vs Stephen
+- Chuck vs Jim
+- Tao vs Dave
 
 ## Week 12
 
-- Chuck vs Alex/Kirk
-- Steve vs Ken
-- Dave vs Jim
-- Craig vs Bryan
-- Jourdain vs Tao
-- Ty vs Chris
+- Tao vs Craig
+- Chris vs Alex/Kirk
+- Bryan vs Ken
+- Chuck vs Jourdain
+- Jim vs Dave
+- Ty vs Stephen
 
 ## Week 13
 
-- Chuck vs Steve
-- Ken vs Alex/Kirk
-- Dave vs Craig
-- Bryan vs Jim
-- Jourdain vs Ty
-- Chris vs Tao
+- Tao vs Chris
+- Alex/Kirk vs Craig
+- Bryan vs Chuck
+- Jourdain vs Ken
+- Jim vs Ty
+- Stephen vs Dave
 
 ## Week 14
 
-- Chuck vs Ken
-- Alex/Kirk vs Steve
-- Dave vs Bryan
-- Jim vs Craig
-- Jourdain vs Chris
-- Tao vs Ty
+- Tao vs Alex/Kirk
+- Craig vs Chris
+- Bryan vs Jourdain
+- Ken vs Chuck
+- Jim vs Stephen
+- Dave vs Ty
 

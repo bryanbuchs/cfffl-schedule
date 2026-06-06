@@ -4,9 +4,9 @@ import re
 
 # define divisions
 divisions = {
-    "A": ["Chuck","Alex/Kirk","Steve","Ken"],
-    "B": ["Dave","Jim","Craig","Bryan"],
-    "C": ["Jourdain","Tao","Ty","Chris"]
+    "A": ["Tao","Chris","Alex/Kirk","Craig"],
+    "B": ["Bryan","Chuck","Jourdain","Ken"],
+    "C": ["Jim","Ty","Stephen","Dave"]
 }
 
 # build all allowable (cross-division) matchups
